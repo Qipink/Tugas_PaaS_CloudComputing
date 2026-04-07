@@ -3,8 +3,7 @@ const path = require('path');
 const app = express();
 const port = process.env.PORT || 3000;
 
-// Poin 3: Membaca Environment Variable dari Dashboard Render
-const APP_NAME = "Tugas PaaS Kelompok 4";
+const APP_NAME = process.env.APP_NAME || "Tugas PaaS Kelompok 4";
 
 // Middleware untuk file statis (CSS, JS)
 app.use(express.static(__dirname));
