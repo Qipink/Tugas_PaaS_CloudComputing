@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Culinary Recipes | Direktori Resep</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-content">
+        <a href="#" class="logo">Culinary Recipes</a>
+        <div class="search-bar">
+          <label for="search" class="sr-only" style="display: none"
+            >Cari Resep</label
+          >
+          <input
+            type="text"
+            id="search"
+            class="search-input"
+            placeholder="Cari resep (e.g., Pizza, Salad)..."
+          />
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section aria-labelledby="gallery-title">
+        <h1 id="gallery-title" style="margin: 2rem 0 1rem; font-size: 2rem">
+          Koleksi Resep
+        </h1>
+
+        <div id="loading" class="loading">Mengambil data resep...</div>
+        <div id="error" class="error" style="display: none"></div>
+
+        <div id="recipe-container" class="recipe-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2024 Culinary Recipes. Data disediakan oleh
+        <a href="https://dummyjson.com/" target="_blank" rel="noopener"
+          >DummyJSON</a
+        >.
+      </p>
+    </footer>
+
+    <div
+      id="modal"
+      class="modal-overlay"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="modal-content">
+        <button
+          id="close-modal"
+          class="close-btn"
+          aria-label="Tutup detail resep"
+        >
+          &times;
+        </button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
